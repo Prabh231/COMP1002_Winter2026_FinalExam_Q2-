@@ -1,0 +1,58 @@
+<!DOCTYPE html><!-- Declares this document as HTML5 -->
+<html lang="en"><!-- Root element of the webpage, lang="en" helps with accessibility by setting language to english -->
+
+<head>
+    <meta charset="UTF-8"><!-- Sets character encoding so text displays correctly -->
+
+    <title>Tech Workshop Registration</title><!-- added the Title  -->
+    <!--basic style-->
+    <style>
+    
+          input {
+               display:block; 
+          }
+
+          input[type="submit"] {
+               margin-top: 1rem; 
+          }
+          label {
+               display:block; 
+               margin: 1rem 0; 
+          }
+        </style>
+</head>
+<body>
+
+    <h1>Tech Workshop Registration</h1>
+
+    <form id="registrationForm">
+        
+        <!-- Name -->
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <!-- Skill Level -->
+        <label for="level">Skill Level:</label><br>
+        <select id="level" name="level" required>
+            <option value="">Select level</option>
+            <option value="Beginner">Beginner</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Advanced">Advanced</option>
+        </select><br><br>
+
+        <!-- Submit -->
+        <button type="submit">Register</button>
+
+    </form>
+
+    <!-- Message Output -->
+    <p id="message"></p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
